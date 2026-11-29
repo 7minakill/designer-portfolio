@@ -1,0 +1,422 @@
+
+/* =================================
+   1. GLOBAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #151515;
+    color: #EAEAEA;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.container {
+    width: min(94%, 1440px);
+    margin: 0 auto;
+}
+
+
+/* =================================
+   2. HEADER
+================================= */
+
+.header {
+    padding: 28px 0;
+    border-bottom: 1px solid #292929;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.navigation {
+    display: flex;
+    gap: 35px;
+}
+
+.navigation a {
+    font-size: 12px;
+    color: #AAAAAA;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #FFFFFF;
+}
+
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 530px;
+    padding: 75px 0 45px;
+    display: flex;
+    align-items: center;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #AAAAAA;
+    margin-bottom: 25px;
+}
+
+.hero__title {
+    font-size: clamp(75px, 17vw, 240px);
+    line-height: 0.85;
+    font-weight: 400;
+    letter-spacing: -0.09em;
+    margin-left: -10px;
+}
+
+.hero__info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 55px;
+}
+
+.hero__info p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.hero__link {
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 50px;
+    border-bottom: 1px solid #EAEAEA;
+    padding-bottom: 6px;
+    transition: opacity 0.3s ease;
+}
+
+.hero__link:hover {
+    opacity: 0.5;
+}
+
+
+/* =================================
+   4. SECTION ELEMENTS
+================================= */
+
+.introduction,
+.education,
+.works,
+.contacts-preview {
+    padding: 90px 0;
+    border-top: 1px solid #292929;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.section-top p {
+    font-size: 11px;
+    color: #AAAAAA;
+    letter-spacing: 0.5px;
+}
+
+.section-title {
+    font-size: clamp(48px, 10vw, 115px);
+    font-weight: 500;
+    letter-spacing: -0.075em;
+    line-height: 0.95;
+    margin-bottom: 45px;
+}
+
+
+/* =================================
+   5. INTRODUCTION
+================================= */
+
+.introduction__grid {
+    display: grid;
+    grid-template-columns: 1.6fr 0.9fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.introduction__image {
+    height: 360px;
+    object-position: center;
+}
+
+.introduction__content h3 {
+    font-size: clamp(28px, 4vw, 48px);
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.introduction__content p {
+    font-size: 13px;
+    color: #AAAAAA;
+    max-width: 320px;
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 25px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #AAAAAA;
+    transition: opacity 0.3s ease;
+}
+
+.text-link:hover {
+    opacity: 0.5;
+}
+
+.section-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    font-size: 11px;
+}
+
+
+/* =================================
+   6. EDUCATION
+================================= */
+
+.education__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.education__item {
+    padding-top: 20px;
+    border-top: 1px solid #555555;
+}
+
+.education__item h3 {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.education__item p {
+    font-size: 13px;
+    color: #999999;
+}
+
+
+/* =================================
+   7. PROJECTS
+================================= */
+
+.works__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.work-card img {
+    height: 340px;
+    transition: opacity 0.4s ease;
+}
+
+.work-card a:hover img {
+    opacity: 0.7;
+}
+
+.work-card__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    gap: 15px;
+}
+
+.work-card__info h3 {
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.work-card__info span {
+    font-size: 11px;
+    color: #999999;
+}
+
+
+/* =================================
+   8. CONTACTS
+================================= */
+
+.contacts-preview {
+    padding-top: 110px;
+    padding-bottom: 120px;
+}
+
+.contacts-preview .section-title {
+    font-size: clamp(65px, 12vw, 150px);
+    margin-top: 50px;
+}
+
+
+/* =================================
+   9. FOOTER
+================================= */
+
+.footer {
+    border-top: 1px solid #292929;
+    padding: 30px 0;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer p,
+.footer a {
+    font-size: 11px;
+    color: #999999;
+}
+
+
+/* =================================
+   10. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .header {
+        padding: 22px 0;
+    }
+
+    .navigation {
+        gap: 14px;
+    }
+
+    .navigation a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 65px 0;
+    }
+
+    .hero__title {
+        font-size: clamp(65px, 16vw, 120px);
+        margin-left: -5px;
+    }
+
+    .hero__info {
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .hero__info p {
+        font-size: 10px;
+    }
+
+    .introduction,
+    .education,
+    .works,
+    .contacts-preview {
+        padding: 65px 0;
+    }
+
+    .introduction__grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .introduction__image {
+        height: 280px;
+    }
+
+    .education__grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .works__grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .work-card img {
+        height: 300px;
+    }
+
+    .footer__inner {
+        flex-wrap: wrap;
+    }
+}
+
+
+@media (max-width: 420px) {
+
+    .navigation {
+        gap: 9px;
+    }
+
+    .navigation a {
+        font-size: 9px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .section-top p {
+        font-size: 9px;
+    }
+
+    .section-title {
+        font-size: 55px;
+    }
+
+    .hero__info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
