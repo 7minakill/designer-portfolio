@@ -315,6 +315,17 @@ img {
     color: #999999;
 }
 
+.contacts-description {
+    max-width: 680px;
+    margin: 60px 0 80px auto;
+}
+
+.contacts-description p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #777;
+    margin-bottom: 20px;
+}
 
 /* =================================
    10. RESPONSIVE DESIGN
